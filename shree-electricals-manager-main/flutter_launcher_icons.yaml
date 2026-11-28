@@ -1,0 +1,11 @@
+flutter_launcher_icons:
+  # Universal image (for iOS and older Android)
+  image_path: "assets/fg_bulb.png" # You can keep your old combined file here or use fg_bulb.png
+
+  # Android Adaptive Icon configuration
+  android:
+    generate: true
+    adaptive_foreground_image: "assets/fg_bulb.png" # The glowing bulb
+    adaptive_background_image: "assets/bg_dark.png"  # The dark background
+
+  ios: true
